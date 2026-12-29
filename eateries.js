@@ -7,43 +7,54 @@
 const EATERIES = [
   // name, cuisine, city, lat, lng, tip, url
   ["Camellia Rd Tea Bar", "Boba", "San Diego, CA", 32.8328, -117.1713, "Fresh, chewy boba. A bit pricey, so worth it.", "https://www.camelliard.com/"],
-  ["Snow/Mini Monster", "Boba", "San Diego, CA", 32.7157, -117.1611, "Try the Sunset Strawberry Lemonade or Thai Tea w/ Boba.", "https://www.minimonstercafe.com"],
+  ["Snow/Mini Monster", "Boba", "Anaheim, CA", 33.831429,-117.9144751, "Try the Sunset Strawberry Lemonade or Thai Tea w/ Boba.", "https://www.minimonstercafe.com"],
   ["Boba Guys", "Boba", "San Francisco, CA", 37.7749, -122.4194, "Strawberry Matcha Latte is their most popular drink.", "https://www.bobaguys.com/"],
-
   ["Menya Ultra Ramen", "Ramen", "San Diego, CA", 32.8328, -117.1713, "Negi Miso Ramen. Expect a line, it moves fast.", "https://menya-ultra.com"],
-  ["Ajisen Ramen", "Ramen", "San Jose, CA", 37.3382, -121.8863, "Get the ABC (Ajisen Best Combo) Ramen.", "http://www.ajisencalifornia.com"],
-  ["Marufuku Ramen SF", "Ramen", "San Francisco, CA", 37.7850, -122.4300, "Hakata Tonkotsu DX Ramen. Super flavorful.", "https://www.marufukuramen.com"],
+  ["Kunjip", "Korean", "Santa Clara, CA", 37.3457923,-121.9813443, "Popular South Bay Korean eatery known for their cold noodles.", "https://www.yelp.com/biz/kunjip-santa-clara-3?osq=Kunjip+Restaurant"],
+  ["Marufuku Ramen", "Ramen", "San Francisco, CA", 37.7850, -122.4300, "Hakata Tonkotsu DX Ramen. Super flavorful.", "https://www.marufukuramen.com"],
   ["Nishiki Ramen", "Ramen", "San Diego, CA", 32.8328, -117.1513, "Smoke Black Bomb Ramen. Good price and portions.", "https://nishikiramen.com"],
   ["JINYA Ramen Bar", "Ramen", "Dallas, TX", 32.7767, -96.7970, "Dine-in, takeout, and delivery available.", "https://jinya-ramenbar.com/"],
-
   ["Poke Origin", "Poke", "San Francisco, CA", 37.7530, -122.4950, "20+ options, great quality, affordable.", "https://www.thepokeorigin.com"],
   ["Hawaiian Fresh Seafood", "Poke", "San Diego, CA", 32.9150, -117.1450, "Proteins come pre-tossed in sauce. Best poke in SD.", "https://www.hawaiianfreshseafood.com"],
   ["Poke Express", "Poke", "Las Vegas, NV", 36.1699, -115.1398, "Lots of options and great customer service.", "https://www.pokeexpress.net/"],
-
   ["U-Dessert Story", "Dessert", "San Francisco, CA", 37.7749, -122.4194, "Bingsoo and the fondue with bread.", "http://www.udessertstorysf.com"],
   ["Meet Fresh", "Dessert", "San Jose, CA", 37.3382, -121.8863, "Q Mochi Shaved Ice. The wait can be long.", "https://www.meetfresh.us"],
   ["Somi Somi", "Dessert", "Pleasanton, CA", 37.6624, -121.8747, "Upside-down taiyaki and the soft serve.", "https://www.somisomi.com"],
   ["Snoh Iced Shavery", "Dessert", "Phoenix, AZ", 33.4484, -112.0740, "Thai Tea snow ice with lots of toppings.", "https://www.snohice.com"],
-
   ["Kitchen Story", "Brunch", "San Francisco, CA", 37.7749, -122.4194, "Ribeye Omurice. Worth the wait.", "http://www.kitchenstorysf.com"],
-  ["Squat and Gobble", "Brunch", "San Francisco, CA", 37.7410, -122.4660, "Triple Gobble. Easy to reach by metro or bus.", "http://squatandgobble.com"],
-  ["Ellen's", "Brunch", "Dallas, TX", 32.7767, -96.7970, "Biscuits and gravy, or the Big Ol' Breakfast.", "https://www.gritsrule.com"],
+  ["TUR", "Brunch", "San Francisco, CA", 37.7236256,-122.4045763, "Thai brunch spot with turtle aesthetics. Easy to reach by metro or bus.", "https://www.yelp.com/biz/tur-san-francisco"],
+  ["Ellen's", "Brunch", "Dallas, TX", 32.7767, -96.7970, "Biscuits and gravy, or the Big Ol' Breakfast.", "https://ellens.com/"],
   ["Blue Box Bagels and Brew", "Brunch", "San Diego, CA", 32.9150, -117.1450, "Golden Scramble. Great place to get work done.", "https://www.blueboxbagelsandbrew.com"],
-
   ["Philz Coffee", "Coffee", "San Francisco, CA", 37.7749, -122.4194, "Mint Mojito. Fast service.", "https://www.philzcoffee.com"],
   ["Antigua Coffee", "Coffee", "San Francisco, CA", 37.7420, -122.4800, "Iced Vanilla Latte. Good study spot.", "https://www.antiguacoffeeco.com"],
-
   ["Oscar's Mexican Seafood", "Mexican", "San Diego, CA", 32.7970, -117.2550, "Smoked Fish Tacos. Pricey but good portions.", "http://www.oscarsmexicanseafood.com"],
   ["The Taco Spot", "Mexican", "Hollywood, FL", 26.0112, -80.1495, "Beachside tacos and phenomenal drinks.", "https://tacospothollywood.com"],
-
   ["Lou Malnati's Pizzeria", "Italian", "Chicago, IL", 41.8781, -87.6298, "The Malnati Chicago Classic deep dish.", "https://www.loumalnatis.com"],
-  ["Giovanni", "Italian", "Paris, France", 48.8566, 2.3522, "Spaghetti Carbonara and the pizzas.", "https://www.tripadvisor.com/Restaurant_Review-g187147-d1326443-Reviews-Giovanni-Paris_Ile_de_France.html"],
-  ["Terrazza Dei Nobili", "Italian", "Venice, Italy", 45.4408, 12.3155, "Squid Ink Spaghetti. Sit outside for the views.", "https://www.tripadvisor.com/Restaurant_Review-g187870-d3135967-Reviews-Ristorante_Terrazza_Dei_Nobili-Venice_Veneto.html"],
-
+  ["Giovanni", "Italian", "Paris, France", 48.8566, 2.3522, "Spaghetti Carbonara and the pizzas.", "https://www.dongiovanniparis.com/"],
+  ["Terrazza Dei Nobili", "Italian", "Venice, Italy", 45.4408, 12.3155, "Squid Ink Spaghetti. Sit outside for the views.", "https://terrazzanobili.com/"],
   ["Fuller's Ale and Pie House", "British", "London, UK", 51.5074, -0.1278, "Handcrafted pies and mini pies.", "https://www.fullers.co.uk/pubs/fullers-kitchen/ale-and-pie"],
-
   ["Marugame Udon", "Japanese", "San Francisco, CA", 37.7749, -122.4194, "Tonkotsu Udon or Nikutama Udon.", "https://www.marugameudon.com"],
-
   ["Lou's Sandwiches", "Sandwiches", "San Francisco, CA", 37.7749, -122.4194, "The Italian Special. Lots of options.", "http://www.louscafesf.com"],
-  ["Golden Island Cafe", "Dessert", "San Francisco, CA", 37.7540, -122.4890, "Mango Sago. A classic hangout spot.", "https://goldenislandcafetogo.com"]
+  ["Golden Island Cafe", "Dessert", "San Francisco, CA", 37.7540, -122.4890, "Mango Sago. A classic hangout spot.", "https://goldenislandcafetogo.com"],
+  ["BASO Omotesando", "Soba", "Shibuya, Tokyo, JP", 35.667031,139.7024328, "Duck soba specialty restaurant. Do NOT sleep on their egg tempura rice bowl.", "https://baso-omotesando.com"],
+  ["Khao Tiew", "Thai", "San Francisco, CA", 37.7410914,-122.4676428, "One of the best Thai restaurants in SF!", "https://khaotiew.square.site"],
+  ["Momiji", "Japanese", "Chuo Ward, Osaka, JP", 34.6664667,135.5113889, "Okonomiyaki specialty restaurant.", "https://tabelog.com/en/osaka/A2701/A270205/27040855/"],
+  ["Ikura", "Japanese", "Dogenzaka, Tokyo, JP", 35.6569418,139.6930416, "Omurice with a paw print.", "https://tabelog.com/en/tokyo/A1303/A130301/13297345/"],
+  ["Kajiken", "Japanese", "San Mateo, CA", 37.5666953,-122.3265685, "Michelin Guide soupless ramen restaurant.", "https://www.kajikenusa.com"],
+  ["Siam Noodle and Rice", "Thai", "Chicago, IL", 41.9579718,-87.6555776, "Family owned Thai joint", "https://siamnoodleandrice.com/index.html"],
+  ["TJ Tacos", "Mexican", "Escondido, CA", 33.1283073,-117.0750693, "Northern San Diego's version of Tacos El Gordo, but better!", "https://tj-tacos.com"],
+  ["Saigon Sandwich", "Vietnamese", "San Francisco, CA", 37.7831313,-122.4199368, "Cheap and affordable banh mi spot.", "https://www.saigonsandwich.com"],
+  ["Daeho Kalbijjim and Beef Soup", "Korean", "San Mateo, CA", 37.5660441,-122.3264002, "Kalbijjim is a MUST get. Worth the wait.", "https://daeho-kalbijjim.com"],
+  ["San Tung", "Chinese", "San Francisco, CA", 37.7637636,-122.4715754, "Their chicken wings are a HIT every time.", "https://www.santungsf.com"],
+  ["The Fire Spot", "Korean", "San Diego, CA", 32.8248615,-117.1585076, "Charcoal grill AYCE Korean BBQ spot.", "https://www.yelp.com/biz/the-fire-spot-san-diego"],
+  ["Noori Chicken", "Korean", "Chicago, IL", 41.9406379,-87.6536263, "One of the best Korean fried chicken spots in Chicago!", "https://noorichicken.com"],
+  ["Avenue 26 Tacos", "Mexican", "Los Angeles, CA", 34.1357868,-118.1914769, "Some of the best street tacos in Los Angeles.", "https://originalave26.com"],
+  ["Puesto La Jolla", "Mexican", "La Jolla, CA", 32.8469907,-117.2764095, "Modern Mexican restaurant known for their blue corn tortillas, that are hand-pressed daily.", "https://www.eatpuesto.com/san-diego/"],
+  ["Mazra", "Mediterranean", "Redwood City, CA", 37.4864277,-122.2294298, "Laid back modern Mediterranean restaurant.", "https://www.eatmazra.com"],
+  ["Gangnam Station Korean BBQ", "Los Angeles, CA", 34.0618872,-118.3112082, "AYCE Korean BBQ spot in the heart of LA's Koreatown.","https://www.gangnamstationbbq.com"],
+  ["A&J Restaurant", "Taiwanese", "Irvine, CA", 33.6889034,-117.7756423, "Taiwanese eatery that focuses on comfort flavors.", "https://aj-restaurant.hey-restaurants.com"],
+  ["Handoo Korean BBQ", "Korean", "San Diego, CA", 32.8253379,-117.1568245, "Traditional table-grilled AYCE Korean BBQ spot.", "https://www.handookbbq.com"],
+  ["The Taco Stand", "Mexican", "La Jolla, CA", 32.8393563,-117.279394, "A retro-style Mexican spot more known for their burritos than their tacos.", "https://www.thetacostand.com"],
+  ["Island Style Cafe", "Hawaiian", "Santee, CA", 32.8556629,-116.9755175, "Best Hawaiian food in Santee.", "https://islandstylecafe.com/?utm_source=google"],
+  ["Udon Mugizo - San Mateo", "Japanese", "San Mateo, CA", 37.56411,-122.3273878, "Pricey udon with good vibes.", "https://www.mugizo-us.com/sanmateo"]
 ].map(([name, cuisine, city, lat, lng, tip, url]) => ({ name, cuisine, city, lat, lng, tip, url }));
