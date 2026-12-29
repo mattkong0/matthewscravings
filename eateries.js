@@ -51,7 +51,7 @@ const EATERIES = [
   ["Avenue 26 Tacos", "Mexican", "Los Angeles, CA", 34.1357868,-118.1914769, "Some of the best street tacos in Los Angeles.", "https://originalave26.com"],
   ["Puesto La Jolla", "Mexican", "La Jolla, CA", 32.8469907,-117.2764095, "Modern Mexican restaurant known for their blue corn tortillas, that are hand-pressed daily.", "https://www.eatpuesto.com/san-diego/"],
   ["Mazra", "Mediterranean", "Redwood City, CA", 37.4864277,-122.2294298, "Laid back modern Mediterranean restaurant.", "https://www.eatmazra.com"],
-  ["Gangnam Station Korean BBQ", "Los Angeles, CA", 34.0618872,-118.3112082, "AYCE Korean BBQ spot in the heart of LA's Koreatown.","https://www.gangnamstationbbq.com"],
+  ["Gangnam Station Korean BBQ", "Korean", "Los Angeles, CA", 34.0618872,-118.3112082, "AYCE Korean BBQ spot in the heart of LA's Koreatown.","https://www.gangnamstationbbq.com"],
   ["A&J Restaurant", "Taiwanese", "Irvine, CA", 33.6889034,-117.7756423, "Taiwanese eatery that focuses on comfort flavors.", "https://aj-restaurant.hey-restaurants.com"],
   ["Handoo Korean BBQ", "Korean", "San Diego, CA", 32.8253379,-117.1568245, "Traditional table-grilled AYCE Korean BBQ spot.", "https://www.handookbbq.com"],
   ["The Taco Stand", "Mexican", "La Jolla, CA", 32.8393563,-117.279394, "A retro-style Mexican spot more known for their burritos than their tacos.", "https://www.thetacostand.com"],
