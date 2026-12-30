@@ -61,17 +61,18 @@
       return;
     }
 
-    $results.innerHTML = list.map(function (e) {
+    $results.innerHTML = list.map(function (e, i) {
       var dist = e.d == null ? "" : '<span class="dist">' + (e.d < 10 ? e.d.toFixed(1) : Math.round(e.d)) + " mi away</span>";
       var dir = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(e.name + " " + e.city);
-      return '<div class="col-md-4 col-sm-6"><article class="eatery">' +
+      return '<div class="col-xs-4"><article class="eatery">' +
         '<div class="eatery-top"><span class="tag">' + esc(e.cuisine) + "</span>" + dist + "</div>" +
         "<h2>" + esc(e.name) + "</h2>" +
         '<p class="city">' + esc(e.city) + "</p>" +
         '<p class="tip">' + esc(e.tip) + "</p>" +
         '<a href="' + esc(e.url) + '" target="_blank" rel="noopener"><button type="button">Check it Out!</button></a> ' +
         '<a class="dir" href="' + esc(dir) + '" target="_blank" rel="noopener">Directions</a>' +
-        "</article></div>";
+        "</article></div>" +
+        ((i + 1) % 3 === 0 ? '<div class="clearfix"></div>' : "");
     }).join("");
   }
 
