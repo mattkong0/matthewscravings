@@ -119,5 +119,10 @@
 .page { padding-bottom: 110px; }
 
 @media (max-width: 600px) {
-  #count { font-size: 22px; }
+  .eatery { padding: 10px; min-height: 0; }
+  .eatery h2 { font-size: 18px; }
+  .eatery .tip { font-size: 13px; min-height: 0; }
+  .eatery .tag, .eatery .dist { font-size: 11px; }
+  .eatery button { font-size: 12px; padding: 4px 8px; }
+  .eatery .dir { display: block; margin: 6px 0 0; font-size: 12px; }
 }
