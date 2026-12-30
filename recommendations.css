@@ -51,36 +51,173 @@ li:hover {
 }
 
 .dropdown .dropdown-menu {
-  height: auto;
-  font-size: 18px;
-  animation: growDown 300ms ease-in-out forwards;
-  transform-origin: top center;
+    height: auto;
+    font-size: 18px;
+    animation: growDown 300ms ease-in-out forwards;
+    transform-origin: top center;
+  }
+
+.parallax {
+  /* The image used */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://www.marketing91.com/wp-content/uploads/2016/03/Customer-reviews-and-recommendations.jpg");
+  z-index: -1;
+  /* Set a specific height */
+  min-height: 600px; 
+  
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-  .parallax {
-    /* The image used */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://media-cdn.tripadvisor.com/media/photo-s/0c/67/85/b9/chinese-food-and-sushi.jpg");
-    z-index: -1;
-    /* Set a specific height */
-    min-height: 600px; 
-  
-    /* Create the parallax scrolling effect */
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-  }
+.page {
+  background-color: #E9E9E9;
+}
 
-  .page {
+/* Update form styling to be responsive and visually appealing */
+#searchForm {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#searchForm .form-group {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+#searchForm label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+#searchForm input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 250px;
+    font-family: 'Oxygen', sans-serif;
+}
+
+#searchForm button {
+    padding: 8px 20px;
+    background-color: #88BBD6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 25px;
+}
+
+#searchForm button:hover {
+    background-color: #5d8ea6;
+}
+
+hr {
+    border-top: 1px solid #ccc;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#results-section h3 {
+    font-family: 'Chewy', cursive;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Style the dynamically added results cards */
+.panel-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #337ab7;
+    font-size: 1.2em;
+}
+
+.panel {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.panel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.panel-heading {
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #ddd;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.panel-body {
+    font-family: 'Oxygen', sans-serif;
+}
+
+.panel-body p {
+    margin: 5px 0;
+}
+
+/* Star rating icons */
+.fa-star, .fa-star-half-o {
+    color: gold;
+}
+
+.btn-info {
+    background-color: #88BBD6;
+    border-color: #88BBD6;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.btn-info:hover {
+    background-color: #5d8ea6;
+    border-color: #5d8ea6;
+}
+
+#status {
+    font-family: 'Poppins', sans-serif;
+    color: #777;
+    margin-top: 20px;
+    font-size: 1.1em;
+}
+
+/* General improvements and media queries */
+body {
+    margin: 0;
     background-color: #E9E9E9;
-  }
+}
 
-  .footer {
-    position: fixed;
-    left: 0;
-    bottom: 0;
+.footer {
     width: 100%;
     background-color: #cdcdcd;
     color: black;
     text-align: center;
- }
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    #searchForm .form-group {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    #searchForm input[type="text"] {
+        width: 100%;
+    }
+
+    .panel {
+        margin: 10px 0;
+    }
+}
