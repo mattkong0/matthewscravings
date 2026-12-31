@@ -61,7 +61,7 @@ const EATERIES = [
   ["Binge Coffee House", "Coffee", "San Francisco, CA", 37.7643687,-122.4246189, "Vietnamese coffee and matcha in one shop. One of my personal favorite Bay Area matcha spots!", "https://bingecoffee.com"],
   ["Nakamura Tokichi Byodo-in", "Tea", "Uji, JP", 34.8915176,135.8040354, "Matcha cafe known for their matcha parfait.", "https://tokichi.jp/pages/byodo-in-store-page"],
   ["Hoho Hojicha", "Tea", "Uji, JP", 34.891148,135.8030269, "Hojicha shop that specializes in hojicha beverages and desserts.", "https://www.hohohojicha.com"],
-  ["Rikuro's Cheesecake", "Bakery", "Yodogawa Ward, Osaka, JP", 34.7331335,135.496741, "Famous Japanese cheesecake specialty chain with locations across Osaka.", "https://www.rikuro.co.jp/shoplist/140.html"],
+  ["Rikuro's Cheesecake", "Bakery", "Osaka, JP", 34.7331335,135.496741, "Famous Japanese cheesecake specialty chain with locations across Osaka.", "https://www.rikuro.co.jp/shoplist/140.html"],
   ["The Matcha Tokyo Miyashita Park", "Tea", "Shibuya, Tokyo, JP", 35.6608746,139.6991414, "Minimalistic matcha cafe located in the heart of Shibuya.", "https://www.the-matcha.tokyo/en/pages/cafe"],
   ["Maruwu Seicha", "Tea", "Palo Alto, CA", 37.4453246,-122.1645359, "The matcha spot for Stanford students.", "https://www.maruwuseicha.us"],
   ["CAFE ANNON Namba", "Japanese", "Chuo Ward, Osaka, JP", 34.6642543,135.5015533, "Cozy dessert cafe serving souffle pancakes.", "https://cafe-annon.com"],
